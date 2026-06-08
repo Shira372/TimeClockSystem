@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>TimeClockApi.Application</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- ILogger<T> abstractions used by application services. -->
+    <PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="8.0.*" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TimeClock.Domain\TimeClock.Domain.csproj" />
+  </ItemGroup>
+
+</Project>
